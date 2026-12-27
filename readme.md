@@ -15,9 +15,9 @@ This repository contains a sample Mesh adapter and a sample Edge adapter.
 Both are configured in a tenant as an entity of the CK type `System.Communication/Adapter`; whether an adapter runs as Edge or Mesh adapter is decided by the code that hosts it (`AdapterBuilder` vs. `WebAdapterBuilder`), not by the CK type.
 
 Adapters are written in C# and can be run on Windows, Linux, and macOS. The adapters are built using the OctoMesh SDK.
-OctoMesh SDK is a .NET library that provides the necessary interfaces and classes to create adapters for OctoMesh and is available as a NuGet package for .NET 10.0.
+OctoMesh SDK is a .NET library that provides the necessary interfaces and classes to create adapters for OctoMesh and is available as a NuGet package for .NET 11.0.
 
-Edge adapters may target .NET 10 or .NET Framework 4.8. Mesh adapters must target .NET 10.
+Edge adapters may target .NET 11 or .NET Framework 4.8. Mesh adapters must target .NET 11.
 
 ## Plug or Socket?
 Adapters may be of type Plug or Socket, or both.
