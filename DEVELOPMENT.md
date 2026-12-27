@@ -11,7 +11,7 @@
 | Builder | `AdapterBuilder` | `WebAdapterBuilder` |
 | SDK | `Microsoft.NET.Sdk.Worker` | `Microsoft.NET.Sdk` |
 | Type | Active (Plug) | Passive (Socket) |
-| Target Framework | .NET 10 / .NET Framework 4.8 | .NET 10+ |
+| Target Framework | .NET 11 / .NET Framework 4.8 | .NET 11+ |
 | Bandwidth | Limited (through EventHub) | High (direct connection) |
 | NuGet Package | `Meshmakers.Octo.Sdk.Common` | `Meshmakers.Octo.Sdk.MeshAdapter` + `Meshmakers.Octo.Sdk.Common.Web` |
 
@@ -43,7 +43,7 @@
 
 ## Prerequisites
 
-- [.NET 10.0 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+- [.NET 11.0 SDK](https://dotnet.microsoft.com/download/dotnet/11.0)
 - [OctoMesh CLI (octo-cli)](https://docs.meshmakers.cloud/docs/developerGuide/Sdk/cli)
 - A running OctoMesh instance (local or cloud)
 - For local development: local NuGet packages in `../nuget/` (built via `invoke-buildall`)
@@ -71,7 +71,7 @@ dotnet build Octo.AdapterDemos.sln -c Debug
 dotnet build Octo.AdapterDemos.sln -c Release
 ```
 
-Output binaries are located in `bin/<Configuration>/net10.0/`.
+Output binaries are located in `bin/<Configuration>/net11.0/`.
 
 ### Updating Local NuGet Packages
 
