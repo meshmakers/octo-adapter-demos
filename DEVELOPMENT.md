@@ -71,7 +71,7 @@ dotnet build Octo.AdapterDemos.sln -c Debug
 dotnet build Octo.AdapterDemos.sln -c Release
 ```
 
-Output binaries are located in `bin/<Configuration>/net10.0/`.
+Output binaries are located in `bin/<Configuration>/net11.0/`.
 
 ### Updating Local NuGet Packages
 
